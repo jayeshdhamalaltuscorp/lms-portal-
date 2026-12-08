@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* Brand: red on white. Used through the `brand-*` utilities (bg-brand-600, text-brand-700…). */
+@theme {
+  --color-brand-50: #fff2f2;
+  --color-brand-100: #ffe1e1;
+  --color-brand-200: #ffc8c8;
+  --color-brand-300: #ffa1a1;
+  --color-brand-400: #f86a6a;
+  --color-brand-500: #ec3c3c;
+  --color-brand-600: #d42230;
+  --color-brand-700: #b11724;
+  --color-brand-800: #921621;
+  --color-brand-900: #791820;
+  --color-brand-950: #42070c;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: #ffffff;
+  color: #171717;
+}
+
+::selection {
+  background: var(--color-brand-100);
+  color: var(--color-brand-900);
+}
+
+/* Lesson notes: keep plain-text formatting readable. */
+.lesson-content {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.75;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
+}
